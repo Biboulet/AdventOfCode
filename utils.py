@@ -180,3 +180,10 @@ def read_file(path):
     if os.path.isfile(path):
         return open(path, "r").read().splitlines()
     print("File does not exist")
+
+def print_grid(grid):
+    for y in range(len(grid[0])):
+        line = ""
+        for x in range(len(grid)):
+            line+=grid[x][y]
+        print(line)

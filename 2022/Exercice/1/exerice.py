@@ -20,6 +20,7 @@ def solvep2(elves_supplies):
     return sum([sum(val) for val in sorted(elves_supplies, key=lambda current:sum(current), reverse=True)[:3]])
 
 
+
 if __name__ == "__main__":
     elves_supplies = parse_input(scans)
     print(solvep2(elves_supplies))
